@@ -1,0 +1,23 @@
+{
+    ".smc": "Super Nintendo",
+    ".nes": "Nintendo Entertainment System",
+    ".gba": "Game Boy Advance",
+    ".gbc": "Game Boy Color",
+    ".gb": "Game Boy",
+    ".n64": "Nintendo 64",
+    ".bin": "Sega Genesis",
+    ".gen": "Sega Genesis",
+    ".smd": "Sega Genesis",
+    ".psx": "PlayStation",
+    ".iso": "PlayStation",
+    ".gcn": "GameCube",
+    ".nds": "Nintendo DS",
+    ".cdi": "Sega Dreamcast",
+    ".pce": "TurboGrafx-16/PC Engine",
+    ".z64": "Nintendo 64",
+    ".sfc": "Super Nintendo",
+    ".cue": "PlayStation",
+    ".gdi": "Sega Dreamcast",
+    ".sms": "Sega Master System",
+    ".gg": "Sega Game Gear"
+}
